@@ -1,0 +1,15 @@
+{
+  "id": "unionrp",
+  "title": "Union-RP",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "entry": {
+    "shared": "gamemode/sh_init.lua",
+    "server": "gamemode/sv_init.lua",
+    "client": "gamemode/cl_init.lua"
+  },
+  "dependencies": ["base"],
+  "maps": {
+    "default": "minimal"
+  }
+}
